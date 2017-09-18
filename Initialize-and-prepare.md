@@ -1,0 +1,25 @@
+You should launch up the game servers **at the beginning line at the `onCreate()` method of your `MainActivity`**.
+
+Make sure that all the modules and the networks work well, otherwise the functionalities won't be supported at all.
+
+---
+
+`CoreGameServer` is a singleton which a facade supporting all the modules you need, you should launch it first,
+using `CoreGameServer.getInstance()` to get the instance object of it.
+
+**Launch the server**:
+
+Use `startEngine(Context context)`, and simply pass the `MainActivity` instance as an argument. 
+>This will start up the `IntentService` to hold up the socket infrastructure and prepare modules needed.
+
+**Get the module**:
+
+Use `getModule(ModuleName name), and pass the module name which an **enum**.
+
+>for example, to get the signing module which supports user sign in function:
+```
+CoreGameServer server = CoreGameServer.getInstance();
+UserSigningModule signingModule = (UserSigningModule) server.getModule(ModuleName.SIGNING);
+
+/* then you can start using module to do what you need */
+```
