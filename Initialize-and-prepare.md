@@ -14,6 +14,9 @@ Use `startEngine(Context context)`, and simply pass the `MainActivity` instance 
 
 **Get the module**:
 
+The core partition all the functionalities into each module,
+For example, if you want a **sign-in** functionality, you need a **UserSigningModule**,
+if you want to show a room list, then you need a **RoomListModule**.
 Use `getModule(ModuleName name), and pass the module name which an **enum**.
 
 >for example, to get the signing module which supports user sign in function:
