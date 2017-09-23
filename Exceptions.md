@@ -4,6 +4,7 @@ Below all the listed exception showing that the possible error will occur from e
 > The exception will be throwed into all the callback method on...Error(Exception err)
 
 Server : 
+> The Server exception will be throwed by all the operations relating to server request.
 
 `GameIOException` : There was something goes wrong when initializing the socket.
 `ConnectionTimedOutException` : Network problem, the socket cannot connect to the server.
