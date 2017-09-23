@@ -1,4 +1,4 @@
-`GameCoreException` is the base exception, means all the exception extends from it.
+`GameCoreException` is the base exception, means all the exception below extends from it.
 
 Below all the listed exception showing that the possible error will occur from each module :
 > The exception will be throwed into all the callback method on...Error(Exception err)
