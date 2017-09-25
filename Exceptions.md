@@ -9,6 +9,9 @@ Server :
 `GameIOException` : There was something goes wrong when initializing the socket.
 `ConnectionTimedOutException` : Network problem, the socket cannot connect to the server.
 
+### Module exception <br/>
+Each module exception contains an error code standing of an exception backend developers should reference to.
+
 UserSigningModule : 
 
-`UserNameFormatException` : The required name from the signing in user is invalid.
+`UserNameFormatException` (100) : The required name from the signing in user is invalid.
