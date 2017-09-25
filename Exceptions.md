@@ -10,7 +10,7 @@ Server :
 `ConnectionTimedOutException` : Network problem, the socket cannot connect to the server.
 
 ### Module exception <br/>
-Each module exception contains an error code on behalf of an exception backend developers should reference to.
+Each module exception contains an **error code** (which inside brackets) on behalf of an exception backend developers should reference to.
 
 UserSigningModule : 
 
