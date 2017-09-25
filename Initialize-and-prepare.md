@@ -1,3 +1,5 @@
+First, all of your game logic activity should extend to `GameActivity`.
+
 You should launch up the game servers **at the beginning line at the `onCreate()` method of your `MainActivity`**.
 
 Make sure that all the modules and the networks work well, otherwise the functionalities won't be supported at all.
