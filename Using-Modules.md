@@ -1,4 +1,4 @@
-### All modules support different functionalities but have same processes to setup and use, <br/>the tutorial will cover only the `UserSigningModule`.
+All modules support different functionalities but have same processes to setup and use, **notice for this**: all activities using the module should register the module's callback to the module in `onResume()` and unregister the module's callback in `onStop()`. <br/>the tutorial will cover only the `UserSigningModule`.
 
 > get the instance:
 ```
