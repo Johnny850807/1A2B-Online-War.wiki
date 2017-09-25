@@ -1,4 +1,6 @@
-First, all of your game logic activity should extend to `GameActivity`.
+First, all of your activities dealing with the game logics should extend to `GameActivity` which helps you to manage some lifecycles.
+
+---
 
 You should launch up the game servers **at the beginning line at the `onCreate()` method of your `MainActivity`**.
 
