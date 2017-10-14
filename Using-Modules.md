@@ -1,10 +1,8 @@
 All modules support different functionalities but have same processes to setup and use, <br/>
 
-**Notice for this: all activities using the module should register the module's callback to the module in `onResume()` and unregister the module's callback in `onStop()`.**  <br/>
+The tutorial will cover only the `UserSigningModule` and the 'RoomListModule'.
 
-The tutorial will cover only the `UserSigningModule`.
-
-> get the instance:
+> To get the instance:
 ```
 CoreGameServer server = CoreGameServer.getInstance();
 UserSigningModule signingModule = (UserSigningModule) server.getModule(ModuleName.SIGNING);
@@ -30,3 +28,4 @@ signingModule.signIn(name , new UserSigningModule.Callback() {
         });
 ```
 
+And for the next module, **RoomListModule**, the difference from here is that you should manage the lifecycle of the callback reference.
