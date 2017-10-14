@@ -27,5 +27,8 @@ signingModule.signIn(name , new UserSigningModule.Callback() {
             }
         });
 ```
-
+---
 And for the next module, **RoomListModule**, the difference from here is that you should manage the lifecycle of the callback reference.
+
+Many of modules support registerCallback(callback) and  unregisterCallback(callback) methods,
+you should invoke to register the callback within the onResume() lifecycle and unregister the callback within the onStop() lifecycle.
