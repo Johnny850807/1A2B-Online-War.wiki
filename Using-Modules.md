@@ -33,6 +33,8 @@ And for the next module, **RoomListModule**, the difference from here is that yo
 Many of modules support `registerCallback(callback)` and  `unregisterCallback(callback)` methods,
 you should invoke to register the callback within the `onResume()` lifecycle and unregister the callback within the `onStop()` lifecycle.
 
+> Note that: If you do not unregister the callback reference when you've been to the next activity, the error might occur because the callback is still listening to the event but the activity is not visible.
+
 Therefore you can start using the module for each functionality.
 
 For example, To get the current online roomlist :
