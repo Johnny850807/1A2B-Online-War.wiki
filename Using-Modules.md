@@ -30,5 +30,22 @@ signingModule.signIn(name , new UserSigningModule.Callback() {
 ---
 And for the next module, **RoomListModule**, the difference from here is that you should manage the lifecycle of the callback reference.
 
-Many of modules support registerCallback(callback) and  unregisterCallback(callback) methods,
-you should invoke to register the callback within the onResume() lifecycle and unregister the callback within the onStop() lifecycle.
+Many of modules support `registerCallback(callback)` and  `unregisterCallback(callback)` methods,
+you should invoke to register the callback within the `onResume()` lifecycle and unregister the callback within the `onStop()` lifecycle.
+
+Therefore you can start using the module for each functionality.
+
+For example, To get the current online roomlist :
+
+invoke `roomListModule.getGameRoomList()`, then when the roomlist prepared, it will be sended as a parameter into your callback method `onGetRoomList()`. You should do something relating to your UI when you've got the roomlist.
+
+Something like this:
+
+```
+@Override
+void onGetRoomList(List<GameRoom> gameRooms){
+    this.gameRooms = gameRooms;
+    MyAdapter adapter = new MyAdapter(gameRooms);
+    gameListView.setAdapter(adapter);
+}
+```
