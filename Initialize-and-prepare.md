@@ -37,5 +37,11 @@ For all modules mapping, we provide a table for you:
 
 **(Module name)**   **(Module base class name)**
 
-SIGNING  UserSigningModule
-ROOMLIST  RoomListModule
+**SIGNING**  UserSigningModule <br/>
+> Provide all the user-related functions such as a sign in or sign out method.
+You can also get the current in-game player(user) from the module.
+
+**ROOMLIST**  RoomListModule
+> Provide all the room-operating functions such as CRUD of the GameRoom, as well as to listen to
+the events with GameRoom.
+
