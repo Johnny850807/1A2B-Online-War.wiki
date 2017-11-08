@@ -14,7 +14,7 @@ Each module exception contains an **error code** (which inside brackets) on beha
 
 UserSigningModule : 
 
-`UserNameFormatException` (100) : The required name from the signing in user is invalid.
-`RoomStateException` (101) : The room's name should be in the range(1~9).
-`RoomStateException` (102) : The room should be hosted by a player.
-`RoomStateException` (103) : The room should be given a game mode.
+`UserNameFormatException` (100) : The required name from the signing in user is invalid.<br/>
+`RoomStateException` (101) : The room's name should be in the range(1~9). <br/>
+`RoomStateException` (102) : The room should be hosted by a player.<br/>
+`RoomStateException` (103) : The room should be given a game mode.<br/>
